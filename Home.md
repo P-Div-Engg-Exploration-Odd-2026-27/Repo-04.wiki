@@ -1,5 +1,6 @@
 Welcome to the Repo-04 wiki!
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d781e1c7-9c46-4ec7-850a-6c5121e80fbf" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/025ea697-3e7d-4b8e-b98c-f44e4d38b261" />
+
 
 
